@@ -1813,6 +1813,8 @@
     "strategy_fill_first": "Fill first",
     "strategy_round_robin_desc": "Each credential in the tier takes requests in turn.",
     "strategy_weighted_round_robin_desc": "Requests are split across the tier by weight.",
+    "strategy_soonest_reset": "Soonest reset",
+    "strategy_soonest_reset_desc": "New sessions prefer the account whose weekly limit resets first. Missing reset times use round-robin.",
     "strategy_fill_first_desc": "One credential takes everything until it is unavailable, then the next.",
     "affinity_label": "Session affinity",
     "affinity_desc": "Requests of one session stick to one credential. Whether a failure moves the session to another credential follows the rebind setting in the Config Panel.",

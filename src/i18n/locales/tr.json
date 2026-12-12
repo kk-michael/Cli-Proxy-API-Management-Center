@@ -1813,6 +1813,8 @@
     "strategy_fill_first": "Önce doldur",
     "strategy_round_robin_desc": "Katmandaki her kimlik sırayla istek alır.",
     "strategy_weighted_round_robin_desc": "İstekler katman içinde ağırlığa göre bölünür.",
+    "strategy_soonest_reset": "En erken sıfırlama",
+    "strategy_soonest_reset_desc": "Yeni oturumlar, haftalık limiti en erken sıfırlanacak hesaba öncelik verir. Zaman bilgisi eksikse hesaplar sırayla kullanılır.",
     "strategy_fill_first_desc": "Bir kimlik kullanılamaz olana kadar her şeyi alır, sonra sıradakine geçilir.",
     "affinity_label": "Oturum bağlılığı",
     "affinity_desc": "Bir oturumun istekleri aynı kimliğe gider. Bir hatada oturumun başka kimliğe taşınıp taşınmayacağı Yapılandırma Paneli'ndeki yeniden bağlama ayarına bağlıdır.",

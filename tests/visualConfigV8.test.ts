@@ -307,6 +307,7 @@ routing:
       ['wrr', 'weighted-round-robin'],
       ['fillfirst', 'fill-first'],
       ['ff', 'fill-first'],
+      ['soonest-reset', 'soonest-reset'],
       [undefined, 'round-robin'],
     ] as const) {
       expect(parseRoutingStrategy(input)).toBe(expected);
@@ -316,6 +317,13 @@ routing:
     expect(parseYaml(config.applyVisualChangesToYaml(yaml))).toEqual({
       routing: { strategy: 'weighted-round-robin' },
     });
+  });
+
+  test('keeps soonest-reset when editing unrelated fields', () => {
+    const yaml = 'routing: {strategy: soonest-reset}';
+    const config = runVisualConfig(yaml, [{ port: '8317' }]);
+    expect(config.visualValues.routingStrategy).toBe('soonest-reset');
+    expect(parseYaml(config.applyVisualChangesToYaml(yaml)).routing.strategy).toBe('soonest-reset');
   });
 
   test('disable-image-generation reads and writes passthrough', () => {

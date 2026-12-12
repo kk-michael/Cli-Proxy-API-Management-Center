@@ -18,6 +18,24 @@ export interface PolicyPanelProps {
 }
 
 function StrategyMark({ strategy }: { strategy: RoutingStrategy }) {
+  if (strategy === 'soonest-reset') {
+    return (
+      <svg
+        width="18"
+        height="16"
+        viewBox="0 0 18 16"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.5"
+        strokeLinecap="round"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <circle cx="9" cy="8" r="6.5" />
+        <path d="M9 4v4l3 1.5" />
+      </svg>
+    );
+  }
   // Three dots: even (round-robin), graded (weighted), first one filled (fill-first).
   const opacities =
     strategy === 'round-robin'
